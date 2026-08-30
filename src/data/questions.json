@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hist-01",
+    "category": "역사",
+    "difficulty": "easy",
+    "question": "세종대왕이 훈민정음을 반포한 해는?",
+    "choices": ["1418년", "1443년", "1446년", "1450년"],
+    "answerIndex": 2,
+    "explanation": "훈민정음은 1443년에 창제되었고, 3년 뒤인 1446년에 반포되었습니다."
+  },
+  {
+    "id": "hist-02",
+    "category": "역사",
+    "difficulty": "easy",
+    "question": "고려를 건국한 인물은 누구인가?",
+    "choices": ["왕건", "궁예", "견훤", "이성계"],
+    "answerIndex": 0,
+    "explanation": "왕건은 918년 궁예를 몰아내고 고려를 세워 936년 후삼국을 통일했습니다."
+  },
+  {
+    "id": "hist-03",
+    "category": "역사",
+    "difficulty": "medium",
+    "question": "임진왜란이 일어난 해는?",
+    "choices": ["1519년", "1592년", "1636년", "1712년"],
+    "answerIndex": 1,
+    "explanation": "1592년 일본군의 침입으로 임진왜란이 시작되었고, 1598년까지 이어졌습니다."
+  },
+  {
+    "id": "hist-04",
+    "category": "역사",
+    "difficulty": "hard",
+    "question": "삼국 중 불교를 가장 먼저 공인한 나라는?",
+    "choices": ["신라", "백제", "가야", "고구려"],
+    "answerIndex": 3,
+    "explanation": "고구려가 372년 소수림왕 때 가장 먼저 불교를 받아들였고, 백제는 384년, 신라는 527년에 공인했습니다."
+  },
+  {
+    "id": "hist-05",
+    "category": "역사",
+    "difficulty": "easy",
+    "question": "3·1 운동이 일어난 해는?",
+    "choices": ["1910년", "1919년", "1926년", "1945년"],
+    "answerIndex": 1,
+    "explanation": "1919년 3월 1일 시작된 전국적인 독립 만세 운동으로, 대한민국 임시정부 수립의 계기가 되었습니다."
+  },
+  {
+    "id": "sci-01",
+    "category": "과학",
+    "difficulty": "easy",
+    "question": "물의 화학식은 무엇인가?",
+    "choices": ["H2O", "CO2", "O2", "NaCl"],
+    "answerIndex": 0,
+    "explanation": "물 분자는 수소 원자 2개와 산소 원자 1개로 이루어져 H2O로 표기합니다."
+  },
+  {
+    "id": "sci-02",
+    "category": "과학",
+    "difficulty": "medium",
+    "question": "인체에서 가장 넓은 면적을 차지하는 기관은?",
+    "choices": ["간", "폐", "피부", "심장"],
+    "answerIndex": 2,
+    "explanation": "피부는 성인 기준 약 1.5~2제곱미터에 이르는 인체 최대의 기관입니다."
+  },
+  {
+    "id": "sci-03",
+    "category": "과학",
+    "difficulty": "medium",
+    "question": "진공에서 빛의 속도는 약 얼마인가?",
+    "choices": ["초속 3만 km", "초속 30만 km", "초속 300만 km", "초속 3000만 km"],
+    "answerIndex": 1,
+    "explanation": "진공에서의 광속은 약 299,792,458 m/s로, 초속 약 30만 km입니다."
+  },
+  {
+    "id": "sci-04",
+    "category": "과학",
+    "difficulty": "easy",
+    "question": "원소 기호 'Fe'가 나타내는 원소는?",
+    "choices": ["구리", "납", "은", "철"],
+    "answerIndex": 3,
+    "explanation": "Fe는 철의 라틴어 이름인 ferrum에서 유래한 원소 기호입니다."
+  },
+  {
+    "id": "sci-05",
+    "category": "과학",
+    "difficulty": "easy",
+    "question": "태양계에서 가장 큰 행성은?",
+    "choices": ["목성", "토성", "천왕성", "해왕성"],
+    "answerIndex": 0,
+    "explanation": "목성은 지름이 약 14만 km로 지구의 11배가 넘는 태양계 최대의 행성입니다."
+  },
+  {
+    "id": "geo-01",
+    "category": "지리",
+    "difficulty": "easy",
+    "question": "대한민국에서 가장 큰 섬은?",
+    "choices": ["울릉도", "제주도", "거제도", "강화도"],
+    "answerIndex": 1,
+    "explanation": "제주도의 면적은 약 1,833제곱킬로미터로 국내에서 가장 큰 섬입니다."
+  },
+  {
+    "id": "geo-02",
+    "category": "지리",
+    "difficulty": "medium",
+    "question": "일반적으로 세계에서 가장 긴 강으로 꼽히는 강은?",
+    "choices": ["아마존강", "양쯔강", "미시시피강", "나일강"],
+    "answerIndex": 3,
+    "explanation": "나일강은 길이 약 6,650km로 통상 세계 최장으로 분류됩니다. 측정 기준에 따라 아마존강이 더 길다는 주장도 있습니다."
+  },
+  {
+    "id": "geo-03",
+    "category": "지리",
+    "difficulty": "medium",
+    "question": "호주의 수도는 어디인가?",
+    "choices": ["시드니", "멜버른", "캔버라", "브리즈번"],
+    "answerIndex": 2,
+    "explanation": "시드니와 멜버른의 수도 경쟁을 절충하기 위해 두 도시 사이에 계획 도시 캔버라를 세워 수도로 삼았습니다."
+  },
+  {
+    "id": "geo-04",
+    "category": "지리",
+    "difficulty": "easy",
+    "question": "세계에서 해발 고도가 가장 높은 산은?",
+    "choices": ["에베레스트산", "K2", "킬리만자로산", "몽블랑산"],
+    "answerIndex": 0,
+    "explanation": "히말라야산맥의 에베레스트산은 해발 약 8,849m로 세계 최고봉입니다."
+  },
+  {
+    "id": "geo-05",
+    "category": "지리",
+    "difficulty": "easy",
+    "question": "다음 중 아프리카 대륙에 있는 사막은?",
+    "choices": ["고비 사막", "사하라 사막", "아타카마 사막", "모하비 사막"],
+    "answerIndex": 1,
+    "explanation": "사하라 사막은 북아프리카에 걸쳐 있으며 면적 약 900만 제곱킬로미터의 세계 최대 열대 사막입니다."
+  },
+  {
+    "id": "cult-01",
+    "category": "문화",
+    "difficulty": "medium",
+    "question": "유네스코 인류무형문화유산으로 등재된 한국의 1인 창극 형식 음악은?",
+    "choices": ["판소리", "사물놀이", "가야금 산조", "시조창"],
+    "answerIndex": 0,
+    "explanation": "판소리는 소리꾼과 고수가 이야기를 풀어내는 음악극으로 2003년 유네스코에 등재되었습니다."
+  },
+  {
+    "id": "cult-02",
+    "category": "문화",
+    "difficulty": "easy",
+    "question": "「모나리자」를 그린 화가는?",
+    "choices": ["미켈란젤로", "레오나르도 다 빈치", "라파엘로", "보티첼리"],
+    "answerIndex": 1,
+    "explanation": "레오나르도 다 빈치가 16세기 초에 그린 작품으로, 현재 프랑스 루브르 박물관에 소장되어 있습니다."
+  },
+  {
+    "id": "cult-03",
+    "category": "문화",
+    "difficulty": "medium",
+    "question": "제1회 근대 올림픽이 열린 도시는?",
+    "choices": ["파리", "런던", "아테네", "로마"],
+    "answerIndex": 2,
+    "explanation": "1896년 고대 올림픽의 발상지인 그리스 아테네에서 제1회 근대 올림픽이 개최되었습니다."
+  },
+  {
+    "id": "cult-04",
+    "category": "문화",
+    "difficulty": "easy",
+    "question": "음력 8월 15일에 해당하는 한국의 명절은?",
+    "choices": ["설날", "단오", "한식", "추석"],
+    "answerIndex": 3,
+    "explanation": "추석은 음력 8월 15일로, 한 해의 수확을 조상에게 감사하는 대표적인 명절입니다."
+  },
+  {
+    "id": "cult-05",
+    "category": "문화",
+    "difficulty": "hard",
+    "question": "베토벤 교향곡 제9번 합창 악장의 가사가 된 시를 쓴 사람은?",
+    "choices": ["괴테", "실러", "하이네", "릴케"],
+    "answerIndex": 1,
+    "explanation": "프리드리히 실러의 시 「환희의 송가」가 4악장 합창 부분의 가사로 사용되었습니다."
+  }
+]
